@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "barcodes-gg"
+dynamic = ["version"]
+description = "Barcode lookup (UPC, EAN, GTIN), sneaker resale prices per size and eBay sold prices, without dependencies"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.8"
+authors = [{ name = "Barcodes.gg", email = "mail@barcodes.gg" }]
+keywords = ["barcode", "upc", "ean", "gtin", "sneakers", "stockx", "ebay", "sold prices"]
+classifiers = ["Programming Language :: Python :: 3", "Typing :: Typed", "Topic :: Software Development :: Libraries"]
+
+[project.urls]
+Homepage = "https://barcodes.gg/barcode-lookup-api"
+Documentation = "https://barcodes.gg/guide/docs/code-wrappers/python-barcodes-code-wrapper/"
+Source = "https://github.com/disable-0001/barcodes-gg-python"
+
+[project.scripts]
+barcodes-gg = "barcodes_gg:main"
+
+[tool.hatch.version]
+path = "barcodes_gg/__init__.py"
